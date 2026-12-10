@@ -1,0 +1,55 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | QuietCafes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo">☕ QuietCafes</a>
+      <nav aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shops.html">Find a Shop</a></li>
+          <li><a href="details.html">Shop Details</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-content">
+    <h1>Why We Built QuietCafes</h1>
+    <p class="subtitle">Helping students and remote workers skip loud cafes, dead laptop batteries, and slow Wi-Fi.</p>
+
+    <div class="split-layout">
+      <div class="card">
+        <h2>Built From Real User Research</h2>
+        <p>Before building this site, we surveyed students and remote workers to find out what ruins a coffee shop study session. The top three dealbreakers were loud crowds, no power outlets, and unreliable Wi-Fi. QuietCafes solves those exact problems by showing verified workspace details before you even leave home.</p>
+      </div>
+
+      <div class="card">
+        <h2>Suggest a Quiet Cafe</h2>
+        <form class="contact-form" action="#" method="post">
+          <label for="cafe-name">Coffee Shop Name</label>
+          <input type="text" id="cafe-name" placeholder="e.g., Oak Street Roasters" required>
+
+          <label for="notes">Outlet &amp; Noise Notes</label>
+          <textarea id="notes" rows="3" placeholder="Tell us about Wi-Fi speed, noise, and outlets..." required></textarea>
+
+          <button type="submit" class="btn">Submit Cafe</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 QuietCafes. Built for remote workers and students.</p>
+    </div>
+  </footer>
+</body>
+</html>
+
