@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuietCafes | Find Your Next Quiet Workspace</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo">☕ QuietCafes</a>
+      <nav aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="shops.html">Find a Shop</a></li>
+          <li><a href="details.html">Shop Details</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Find Your Next Quiet Workspace</h1>
+        <p>Search for distraction-free coffee shops with fast Wi-Fi, plenty of outlets, and low noise levels.</p>
+        <form class="search-bar" action="shops.html" method="get">
+          <input type="text" placeholder="Enter City or Zip Code..." aria-label="City or Zip Code">
+          <button type="submit" class="btn">SEARCH</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="filter-bar">
+      <div class="container filter-options">
+        <strong>Filter By:</strong>
+        <label><input type="checkbox" checked> Low Noise</label>
+        <label><input type="checkbox"> Plenty of Outlets</label>
+        <label><input type="checkbox" checked> Fast Wi-Fi</label>
+        <label><input type="checkbox"> Large Tables</label>
+      </div>
+    </section>
+
+    <section class="container split-layout">
+      <div class="shop-list">
+        <article class="card">
+          <div class="card-header">
+            <h2>The Daily Grind Cafe</h2>
+            <span class="rating">⭐⭐⭐⭐⭐ (4.8)</span>
+          </div>
+          <ul class="specs">
+            <li><strong>Noise Level:</strong> Very Quiet</li>
+            <li><strong>Outlets:</strong> At every table</li>
+            <li><strong>Wi-Fi Speed:</strong> 180 Mbps (Verified)</li>
+          </ul>
+          <a href="details.html" class="btn btn-outline">View Details</a>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h2>Brew &amp; Brainstorm</h2>
+            <span class="rating">⭐⭐⭐⭐ (4.2)</span>
+          </div>
+          <ul class="specs">
+            <li><strong>Noise Level:</strong> Moderate</li>
+            <li><strong>Outlets:</strong> Along the walls</li>
+            <li><strong>Wi-Fi Speed:</strong> 120 Mbps (Verified)</li>
+          </ul>
+          <a href="details.html" class="btn btn-outline">View Details</a>
+        </article>
+      </div>
+
+      <aside class="map-box">
+        <div class="map-placeholder">
+          <h3>Interactive Map</h3>
+          <p>📍 Showing 2 Quiet Cafes Near You</p>
+          <div class="map-pins">
+            <span class="pin">📍 The Daily Grind</span>
+            <span class="pin">📍 Brew &amp; Brainstorm</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 QuietCafes. Built for remote workers and students.</p>
+    </div>
+  </footer>
+</body>
+</html>
